@@ -1,6 +1,6 @@
 const log = console.log;
 import 'dotenv/config';
-import { app } from './src/app.js';
+import app from './src/app.js';
 import { connectDatabase } from './src/database/db.config.js';
 
 

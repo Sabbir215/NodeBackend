@@ -1,9 +1,8 @@
 import express from 'express';
-export const router = express.Router();
+import user from './api/user.api.js';
+export const _ = express.Router();
 
-router.get('/', (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: 'Welcome to the API'
-    });
-});
+_.use("/auth", user);
+
+
+export default _;
