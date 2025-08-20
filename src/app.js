@@ -2,6 +2,7 @@ import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
 import router from './routes/index.api.js';
+import globalErrorHandler from './utils/globalErrorHandler.js';
 const app = express();
 
 app.use(express.json());
@@ -16,14 +17,7 @@ app.use(cors({
 app.use('/api/v1', router);
 
 // Error Handling Middleware
-app.use((err, req, res, next) => {
-    console.error("Error from app: ", err.stack);
-    res.status(500).json({
-        success: false,
-        message: 'Internal Server Error',
-        error: err.message
-    });
-});
+app.use(globalErrorHandler);
 
 
 
