@@ -63,6 +63,3 @@ export default async (req) => {
     )
   }
 }
-
-
-// {"success":false,"statusCode":400,"status":"Client Error","message":{"_original":{"username":"Sabbir215","firstName":"Ibrahim","lastName":"Sabbir","email":"lol@gmail.com","password":"Lol"},"details":[{"message":"\"password\" length must be at least 8 characters long","path":["password"],"type":"string.min","context":{"limit":8,"value":"Lol","label":"password","key":"password"}},{"message":"Password must be at least 8 characters long, contain at least one uppercase letter, one lowercase letter, and one number.","path":["password"],"type":"string.pattern.base","context":{"regex":{},"value":"Lol","label":"password","key":"password"}}]},"isOperational":false,"stack":"Error: ValidationError: \"password\" length must be at least 8 characters long. Password must be at least 8 characters long, contain at least one uppercase letter, one lowercase letter, and one number.\n    at default (file:///Users/sabbir/Desktop/NodeBackend/src/validations/user.validation.js:47:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async file:///Users/sabbir/Desktop/NodeBackend/src/controllers/user.controller.js:7:5\n    at async file:///Users/sabbir/Desktop/NodeBackend/src/utils/asyncHandler.js:4:13","data":null}
